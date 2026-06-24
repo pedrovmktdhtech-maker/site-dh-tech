@@ -5,7 +5,7 @@
   
   <!-- Página inicial -->
   <url>
-    <loc>https://site-dh-tech.com/</loc>
+    <loc>https://dhtechiluminacao.com.br/</loc>
     <lastmod>2026-06-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
@@ -13,7 +13,7 @@
   
   <!-- Produtos -->
   <url>
-    <loc>https://site-dh-tech.com/produtos.html</loc>
+    <loc>https://dhtechiluminacao.com.br/produtos.html</loc>
     <lastmod>2026-06-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -21,7 +21,7 @@
   
   <!-- Catálogo -->
   <url>
-    <loc>https://site-dh-tech.com/catalogo.html</loc>
+    <loc>https://dhtechiluminacao.com.br/catalogo.html</loc>
     <lastmod>2026-06-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -29,7 +29,7 @@
   
   <!-- Galeria -->
   <url>
-    <loc>https://site-dh-tech.com/galeria.html</loc>
+    <loc>https://dhtechiluminacao.com.br/galeria.html</loc>
     <lastmod>2026-06-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -37,7 +37,7 @@
   
   <!-- Depoimentos -->
   <url>
-    <loc>https://site-dh-tech.com/depoimentos.html</loc>
+    <loc>https://dhtechiluminacao.com.br/depoimentos.html</loc>
     <lastmod>2026-06-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -45,9 +45,21 @@
   
   <!-- Sobre -->
   <url>
-    <loc>https://site-dh-tech.com/sobre.html</loc>
+    <loc>https://dhtechiluminacao.com.br/sobre.html</loc>
     <lastmod>2026-06-23</lastmod>
     <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <!-- Contato -->
+  <url>
+    <loc>https://dhtechiluminacao.com.br/contato.html</loc>
+    <lastmod>2026-06-23</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+</urlset>
     <priority>0.8</priority>
   </url>
   

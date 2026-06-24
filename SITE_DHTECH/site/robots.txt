@@ -1,17 +1,26 @@
 # Robots.txt para DH Tech Iluminação
-# Permite que todos os bots rastreiem o site
+# Configuração otimizada para SEO
 
 User-agent: *
 Allow: /
+
+# Disallow pastas sensíveis
 Disallow: /admin/
 Disallow: /temp/
 Disallow: /backup/
+Disallow: /private/
 
 # Velocidade de rastreamento
 Crawl-delay: 1
 
-# Sitemaps
-Sitemap: https://site-dh-tech.com/sitemap.xml
+# Referência ao sitemap
+Sitemap: https://dhtechiluminacao.com.br/sitemap.xml
 
-# Google Search Console
-# Adicione aqui qualquer validação necessária
+# Permitir acesso a recursos importantes
+Allow: /css/
+Allow: /js/
+Allow: /images/
+
+# Google Search Console - descomente ao validar
+# User-agent: Googlebot
+# Allow: /
